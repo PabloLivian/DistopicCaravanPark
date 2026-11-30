@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>M5</b><span>Fase en curso</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>802</b><span>Sliders creados</span></div>
+    <div class="stat"><b>831</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 4 de 8 hechas; M5 (puestos, rótulos y números) en marcha, bloques 1 a 3 de 5 hechos</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 4 de 8 hechas; M5 (puestos, rótulos y números) en marcha, bloques 1 a 4 de 5 hechos</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M5</span><span>30 nov 2026</span></div>
+    <h3>Números de unidad: la 56-K</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m5_b4_56k_dia.webp" data-full="capturas/m5_b4_56k_dia.full.webp" width="900" height="506" alt="Render de día de cerca del costado de una autocaravana blanca: a la izquierda, una ventana con persiana y marco negro redondeado; en medio, la puerta con su marco negro; entre las dos, el número 56-K pintado con plantilla en azul marino; a la derecha, un cartel de un perro con el texto VOTE FOR PRESIDENT; abajo asoma la barandilla verde de la pasarela"><figcaption>La 56-K, la caravana del libro, en la torre más al norte del parque</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m5_b4_56k_noche.webp" data-full="capturas/m5_b4_56k_noche.full.webp" width="900" height="506" alt="El mismo encuadre al anochecer: la ventana brilla en naranja tras la persiana, la bombilla de la puerta ilumina un círculo cálido sobre la chapa y el cartel del perro, y el número 56-K se lee en la penumbra a la izquierda de la puerta"><figcaption>Al anochecer la luz de la puerta cae del otro lado; el número se lee con la luz del ambiente</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m5_b4_puerta_noche.webp" data-full="capturas/m5_b4_puerta_noche.full.webp" width="900" height="506" alt="Render al anochecer bajo una pasarela de rejilla: una caseta de obra de chapa color salmón muy desconchada y oxidada por abajo, con su puerta, una bombilla encendida al lado y el número 57-A en negro junto a una ventana de lamas; a la derecha, un contenedor azul con el rótulo RACCOON INDUSTRIES; pilares IPE y escaleras metálicas alrededor"><figcaption>El 57-A de una caseta de obra, con la pintura más gastada que la de la 56-K</figcaption></figure>
+    </div>
+    <p>En el libro, Wade vive con su tía en la caravana 56-K de las Torres, una dirección que es el número de la torre y una letra. Ahora todas las caravanas del parque tienen la suya, pintada con plantilla junto a la puerta: las torres se numeran por filas de norte a sur empezando por la 56 y, dentro de cada torre, las letras van de abajo arriba, sin la I ni la O para no confundirlas con el 1 y el 0. La caravana más alta de la torre más al norte es la 56-K. El número se busca un hueco de chapa lisa a un lado de la puerta, sin tocar marcos, ventanas, luces ni carteles, y si no lo hay sube encima de la puerta. La tinta es oscura (negro, granate, azul marino o verde) y solo se aclara sobre las carrocerías más oscuras. Cada número está más o menos gastado.</p>
+    <div class="note"><b>Nota técnica</b>Un Font SOP por caravana serían 186 nodos de texto, así que se hace como una imprenta: se escribe una vez el abecedario, cada letra se lleva a su origen con su ancho apuntado y cada número es una fila de puntos, uno por carácter, que copian su letra por el código del carácter. El sitio se busca una vez por modelo del pool, no por caravana: un rectángulo de 42 × 13 cm que se prueba con rayos contra la pared (tiene que haber chapa y sin escalones) y con distancia a todo lo prohibido, avanzando de 5 en 5 cm desde la puerta. Todo va detrás de la caché del render, como los carteles: no se ha vuelto a hornear nada. El desgaste son agujeros en la opacidad con un umbral distinto en cada número; el de los rótulos de los puestos, pensado para letras de 30 cm, se comía media K.</div>
+    <div class="facts"><span>171 caravanas con número</span><span>Letras de 13 cm</span><span>48.000 polígonos</span><span>Sin rehornear</span><span>29 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M5</span><span>27 nov 2026</span></div>
