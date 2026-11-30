@@ -168,7 +168,7 @@
   </header>
 
   <section class="stats" aria-label="Cifras del proyecto">
-    <div class="stat"><b>M6</b><span>Siguiente fase</span></div>
+    <div class="stat"><b>M6</b><span>Fase en curso</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
     <div class="stat"><b>855</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 5 de 8 hechas (M5, puestos, rótulos y números, terminada el 30 nov); siguiente, M6: estructura y coronación</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 5 de 8 hechas; M6, estructura y coronación, en curso (bloque 1, uniones atornilladas, cerrado el 30 nov)</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M6</span><span>30 nov 2026</span></div>
+    <h3>Uniones atornilladas: placas base y nudos viga-pilar</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b1_contrapicado_atardecer.webp" data-full="capturas/m6_b1_contrapicado_atardecer.full.webp" width="900" height="506" alt="Render al atardecer de una torre de caravanas vista desde abajo, en contrapicado: pilares IPE oscuros suben hasta los forjados de rejilla, con caravanas blancas apiladas encima y una plataforma con barandillas en lo alto; en los cruces de pilares y vigas asoman cabezas de tornillo y chapas; a la derecha, nubes iluminadas de naranja por el sol bajo"><figcaption>La toma 11 de la revisión, con la cámara de control y la estructura nueva</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b1_nudo_esquina.webp" data-full="capturas/m6_b1_nudo_esquina.full.webp" width="900" height="506" alt="Vista de visor sin materiales de una esquina de torre: un pilar IPE girado 45 grados; contra su ala, una chapa vertical con seis tornillos, tuercas del lado de las vigas y cabezas detrás del ala; bajo la ménsula corta que llega a las dos vigas que se cruzan en la esquina, una cartela triangular"><figcaption>Nudo de esquina: ménsula corta, chapa de testa con 6 tornillos y cartela</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b1_placa_esquina.webp" data-full="capturas/m6_b1_placa_esquina.full.webp" width="900" height="506" alt="Vista de visor sin materiales de la base de un pilar IPE sobre su zapata de hormigón: una placa base de acero girada con el pilar, con cuatro pernos de anclaje con arandela y tuerca en las esquinas y una cartela triangular soldada al ala"><figcaption>Placa base con cuatro pernos de anclaje sobre la zapata</figcaption></figure>
+    </div>
+    <p>Primer bloque de la fase de estructura y coronación. Al medir los nudos apareció el problema que hacía que la estructura no pareciera unida: las vigas y los pilares no se tocaban. Los pilares van 30 cm por fuera de la esquina de la torre para no rozar las caravanas, y entre el ala de la viga y el pilar quedaban de 7 a 15 cm de aire. Ahora, en cada piso donde llegan vigas a la esquina de un pilar, una ménsula corta de IPE cruza ese hueco y se atornilla al pilar con una chapa de testa de seis tornillos; debajo, una cartela triangular recoge también la viga que pasa. Los pilares apoyan en placas base con cuatro pernos de anclaje sobre sus zapatas, y los de las esquinas de torre, que salían en diagonal, giran 45° para dar la cara a la unión.</p>
+    <div class="note"><b>Nota técnica</b>Cada unión es una plantilla en tres partes copiada a tres puntos: la ménsula en el nudo (con el largo escalado por punto), la chapa con la cartela y las tuercas en la cara del pilar, y las cabezas de los tornillos detrás de su ala o de su alma. Cada punto calcula a qué distancia está la cara según cómo mira su pilar: contra el ala, contra el alma entre las dos alas (una unión al alma de verdad) o, en las esquinas, contra el ala del pilar girado. Así sigue funcionando si cambia el desplazamiento de los pilares. Las piezas heredan la zona de pintura de su pilar y los tornillos son galvanizados. Desde fuera y a contraluz la unión se ve poco, porque queda del lado de la torre; se lee entera de cerca y desde dentro.</div>
+    <div class="facts"><span>455 nudos atornillados</span><span>172 placas base</span><span>59 pilares girados 45°</span><span>+102.000 polígonos</span><span>Cocina en 24 ms</span><span>0 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M5</span><span>30 nov 2026</span></div>
