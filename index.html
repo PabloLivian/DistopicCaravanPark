@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>M5</b><span>Fase en curso</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>831</b><span>Sliders creados</span></div>
+    <div class="stat"><b>855</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 4 de 8 hechas; M5 (puestos, rótulos y números) en marcha, bloques 1 a 4 de 5 hechos</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 4 de 8 hechas; M5 (puestos, rótulos y números) en marcha, bloques 1 a 4 y 4b (puertas) hechos; falta el cierre</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M5</span><span>30 nov 2026</span></div>
+    <h3>Puertas que se leen como puertas</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m5_b4b_56k_dia.webp" data-full="capturas/m5_b4b_56k_dia.full.webp" width="900" height="506" alt="Render de día de cerca del costado de la autocaravana blanca 56-K: la puerta tiene ahora una ranura oscura alrededor, una ventana cuadrada de esquinas redondeadas arriba con cortina, un tirador de aluminio con su bombín y un cerrojo redondo encima, y tres bisagras en el canto de la derecha; las juntas de chapa de la carrocería ya no la cruzan; a la izquierda, el número 56-K y una ventana con persiana; a la derecha, el cartel del perro"><figcaption>La 56-K con su puerta nueva: ranura, ventana, tirador, cerrojo y bisagras</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m5_b4b_capuchina_dia.webp" data-full="capturas/m5_b4b_capuchina_dia.full.webp" width="900" height="506" alt="Render de día a pie de calle: una autocaravana capuchina blanca muy oxidada, la 74-C, con un contenedor amarillo encima; su puerta, con marco oscuro, ventana arriba y una rejilla de lamas abajo, se distingue de la carrocería; al fondo, otra caravana larga y el cercado"><figcaption>A media distancia la puerta ya se distingue: marco, ventana y rejilla</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m5_b4b_puerta_noche.webp" data-full="capturas/m5_b4b_puerta_noche.full.webp" width="900" height="506" alt="Render al anochecer bajo una pasarela de rejilla: la caseta de obra 57-A, de chapa salmón desconchada, con una puerta de marco de aluminio, tirador, cerrojo y una rejilla de lamas abajo; la bombilla de la puerta ilumina la chapa a la derecha"><figcaption>La caseta de obra 57-A, con rejilla de ventilación en la parte baja</figcaption></figure>
+    </div>
+    <p>Las puertas eran un hueco poco profundo del mismo color que la caravana, con un marco negro grueso alrededor: no se leían como puertas. Ahora la hoja está a ras de la chapa y la rodea una ranura oscura de 8 mm, con un marco fino, un tirador con bombín, un cerrojo y tres bisagras. La mitad de las caravanas lleva una ventana en la puerta (el autobús siempre), que se enciende de noche con las demás, y un tercio lleva una rejilla de lamas abajo, sobre todo las casetas de obra. El desgaste también es propio: el óxido de la puerta no continúa el de la carrocería, las juntas de chapa ya no la cruzan, hay roña de manos y pintura gastada junto al tirador, óxido en los cantos y barro, rozaduras y abolladuras en la parte de abajo.</p>
+    <div class="note"><b>Nota técnica</b>La ranura se hace restando un anillo, no la puerta entera: lo que queda dentro es la propia chapa de la carrocería, así que la hoja sigue su curva sin tener que ajustarla. Un grupo por caja que solo acepta caras enteras dentro del contorno marca la hoja. Para el material, el generador le pone tres datos: si es puerta, sus medidas y, en cada punto, la distancia al canto del tirador y la altura sobre el umbral. Con eso el shader dibuja zonas en metros (el óvalo alrededor del tirador, los 40 cm de abajo, los cantos) y desplaza el ruido del óxido solo en la hoja para que su patrón empiece de cero. Ventana, rejilla y cerrojo se sortean por modelo del pool con su propio generador aleatorio, así que ninguna otra caravana cambia.</div>
+    <div class="facts"><span>50 % con ventana</span><span>31 % con rejilla</span><span>Ranura de 8 mm</span><span>72 nodos de material</span><span>24 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M5</span><span>30 nov 2026</span></div>
