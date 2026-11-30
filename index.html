@@ -168,7 +168,7 @@
   </header>
 
   <section class="stats" aria-label="Cifras del proyecto">
-    <div class="stat"><b>M5</b><span>Fase en curso</span></div>
+    <div class="stat"><b>M6</b><span>Siguiente fase</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
     <div class="stat"><b>855</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 4 de 8 hechas; M5 (puestos, rótulos y números) en marcha, bloques 1 a 4 y 4b (puertas) hechos; falta el cierre</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 5 de 8 hechas (M5, puestos, rótulos y números, terminada el 30 nov); siguiente, M6: estructura y coronación</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M5</span><span>30 nov 2026</span></div>
+    <h3>Cierre de M5: la plaza a pie de calle, sin puestos repetidos</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m5_b5_toma06_antes.webp" data-full="capturas/m5_b5_toma06_antes.full.webp" width="900" height="506" alt="Render al anochecer de la plaza a la altura de un peatón, tal como estaba en la revisión del 9 de noviembre: un bar con paredes beis lisas, baldas con botellas verdes todas iguales y taburetes, y a la derecha puestos que son cajas lisas de un solo color, sin rótulos; detrás, torres de caravanas sobre estructuras metálicas"><figcaption>Antes (revisión del 9 de noviembre): paredes beis lisas, botellas iguales y ningún rótulo</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m5_b5_plaza_suelo_anochecer.webp" data-full="capturas/m5_b5_plaza_suelo_anochecer.full.webp" width="900" height="506" alt="El mismo sitio de la plaza al anochecer, con la cámara real de calle: a la izquierda, un taller de chapa ondulada con su rótulo PARTS &amp; TIRES sobre el alero y botes de pintura de colores en la balda; a la derecha, muy cerca, el canto de otro puesto de chapa ondulada con una bombilla encendida; el suelo es tierra con grava y, al fondo, las torres de caravanas con ventanas encendidas"><figcaption>Ahora: chapa ondulada, rótulos, género por oficio y tablones</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m5_b5_bar2_anochecer.webp" data-full="capturas/m5_b5_bar2_anochecer.full.webp" width="900" height="506" alt="Render al anochecer de un bar de chapa ondulada visto de tres cuartos: sobre el alero, el rótulo THE RUSTY CAN en neón amarillo cálido; dentro, dos baldas llenas de botellas de varias formas y colores; delante, una barra de tablones con una tabla en diagonal y un taburete; a la derecha, un puesto de electrónica con su rótulo de neón cian y monitores encendidos; detrás, torres de caravanas sobre el cielo azul de la hora azul"><figcaption>El segundo bar del parque ya no es otro SALOON: THE RUSTY CAN</figcaption></figure>
+    </div>
+    <p>Último paso de la fase de puestos, rótulos y números: volver a la toma de la revisión que la abrió, la plaza a pie de calle al anochecer, donde los puestos parecían cajas. Ahora tienen chapa ondulada, rótulos y género, y el usuario dio la toma por buena. Quedaba un detalle: los dos bares del parque eran el mismo modelo, con el mismo SALOON en neón, y en las calles el mismo rótulo salía tres veces. El reparto de los puestos ahora lleva la cuenta de lo que ya ha salido. Con esto, la fase M5 está terminada.</p>
+    <div class="note"><b>Nota técnica</b>El oficio de cada puesto se sigue sorteando por pesos, con los mismos números aleatorios que antes. Después se mira qué modelos del pool hay de ese oficio y ese ancho y cuántas veces ha salido cada uno. Si el elegido está entre los menos usados, se queda; si no, se cambia por uno de esos. Así nada de lo que no se repetía se mueve: mismas posiciones y mismo número de puestos, y solo cambian los repetidos. Cuando el pool se queda corto (solo hay dos tiendas de dos celdas), las repeticiones se reparten en vez de acumularse en un modelo.</div>
+    <div class="facts"><span>Toma 06 aprobada</span><span>2 bares distintos</span><span>Ningún rótulo 3 veces en la calle</span><span>Fase M5 terminada</span><span>0 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M5</span><span>30 nov 2026</span></div>
