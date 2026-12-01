@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>M6</b><span>Fase en curso</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>855</b><span>Sliders creados</span></div>
+    <div class="stat"><b>872</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 5 de 8 hechas; M6, estructura y coronación, en curso (bloque 1, uniones atornilladas, cerrado el 30 nov)</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 5 de 8 hechas; M6, estructura y coronación, en curso (bloques 1 y 2, uniones atornilladas e imperfección, cerrados el 30 nov y el 1 dic)</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M6</span><span>1 dic 2026</span></div>
+    <h3>Imperfección: caravanas torcidas, calzadas y barandillas dobladas</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b2_calzada_antes_ahora.webp" data-full="capturas/m6_b2_calzada_antes_ahora.full.webp" width="900" height="566" alt="Comparación de dos renders de día de una travel trailer blanca en las afueras, con las torres de caravanas detrás: a la izquierda, antes, la lanza delantera apoya en el suelo; a la derecha, ahora, la caravana está inclinada con la lanza levantada sobre dos pilas de tacos de madera cruzados; debajo de cada una, una ampliación de la zona de la lanza"><figcaption>Una caravana calzada: la lanza sube 2,5° sobre dos pilas de tacos de madera</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b2_p1_torre_antes_ahora.webp" data-full="capturas/m6_b2_p1_torre_antes_ahora.full.webp" width="900" height="252" alt="Comparación de dos vistas de visor de las torres, con caravanas de colores sobre la estructura gris: a la izquierda todas siguen la rejilla; a la derecha cada caravana está girada o desplazada unos centímetros respecto a su forjado"><figcaption>Las mismas torres en rejilla (izquierda) y con imperfección (derecha)</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b2_p3_barandilla_antes_ahora.webp" data-full="capturas/m6_b2_p3_barandilla_antes_ahora.full.webp" width="900" height="252" alt="Comparación de dos vistas de visor de una pasarela del primer piso: a la izquierda la barandilla de tubo es recta; a la derecha el tramo del centro está combado hacia fuera, con los postes vencidos"><figcaption>Barandilla doblada hacia fuera, con los postes vencidos</figcaption></figure>
+    </div>
+    <p>Segundo bloque de la fase de estructura y coronación: quitarle al parque el aspecto de maqueta. Todas las unidades se tuercen un poco en planta (medio grado y unos centímetros) y una de cada cuatro de verdad, entre 2 y 4°, siempre girando alrededor de su puerta para que siga casando con su pasarela y sin chocar con pilares, escaleras ni vecinas. Un 8 % de las caravanas están calzadas: las de un solo eje levantan la lanza sobre pilas de bloques de hormigón o de tacos de madera cruzados, y las de dos apoyos basculan sobre uno y se calzan del otro lado. Y una de cada ocho barandillas intactas aparece doblada hacia fuera, como si alguien se hubiera apoyado demasiado.</p>
+    <div class="note"><b>Nota técnica</b>El giro se calcula después de la estructura y las pasarelas para ver los obstáculos reales: la huella de cada carrocería se mide contra sus celdas, los pilares, los núcleos de escalera y las pasarelas, y si no cabe, el desplazamiento compensa o el giro se reduce. La inclinación de las calzadas va dentro de esa misma transformación, así que el equipamiento, los cables, los números, los carteles y las luces la siguen solos. Al comprobarlo salió un efecto secundario: todo lo que se sortea detrás de la caché (qué ventanas se encienden, la variación de color, la numeración) usaba la posición de cada caravana, y unos centímetros de giro rebarajaban medio parque. Ahora cada unidad guarda su posición de rejilla y los sorteos salen de ahí: el parque torcido enciende exactamente las mismas ventanas que el recto. Los tacos de madera no tienen UVs y van cruzados por hiladas, así que la dirección de la veta sale de la arista más larga de cada cara.</div>
+    <div class="facts"><span>202 unidades torcidas</span><span>15 caravanas calzadas</span><span>188 barandillas dobladas</span><span>0 choques nuevos</span><span>0 luces cambiadas</span><span>17 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M6</span><span>30 nov 2026</span></div>
