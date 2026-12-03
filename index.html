@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>M6</b><span>Fase en curso</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>899</b><span>Sliders creados</span></div>
+    <div class="stat"><b>917</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 5 de 8 hechas; M6, estructura y coronación, en curso (bloques 1 a 3, uniones atornilladas, imperfección y El Tejado, cerrados entre el 30 nov y el 3 dic)</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 5 de 8 hechas; M6, estructura y coronación, en curso (bloques 1 a 4, uniones atornilladas, imperfección, El Tejado y tuberías, cerrados entre el 30 nov y el 3 dic)</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M6</span><span>3 dic 2026</span></div>
+    <h3>Tuberías y mangueras por las fachadas</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b4_tuberias_dia.webp" data-full="capturas/m6_b4_tuberias_dia.full.webp" width="900" height="506" alt="Render de día a pie de calle junto a una torre de caravanas: por los pilares de acero suben tuberías finas galvanizadas y, en el pilar de la derecha, una bajante de plástico color teja; en cada piso salen tramos horizontales hacia las caravanas; al pie de los pilares, junto a las zapatas de hormigón, pequeñas arquetas en el suelo de tierra; al fondo, postes eléctricos y la ciudad lejana"><figcaption>Montantes de agua galvanizados y una bajante de desagüe de PVC subiendo por los pilares de una torre del borde</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b4_p4_pies_render.webp" data-full="capturas/m6_b4_p4_pies_render.full.webp" width="900" height="375" alt="Recorte ampliado del render a ras de suelo: junto a la zapata de un pilar, una tubería galvanizada baja al suelo y entra en una toma con tapa metálica y una llave de volante rojo; más atrás, la bajante color teja acaba en una arqueta de hormigón con tapa"><figcaption>Al pie: toma con llave de volante rojo (agua) y arqueta de hormigón (desagüe)</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b4_p3_manguera.webp" data-full="capturas/m6_b4_p3_manguera.full.webp" width="900" height="506" alt="Vista de visor sin materiales de varias torres desde arriba: entre dos torres cuelga una manguera negra con su comba, amarrada al costado de dos caravanas; a la derecha, una tubería color teja sube por un pilar y sale hacia una caravana"><figcaption>Una manguera colgada entre dos caravanas de torres vecinas (vista de visor)</figcaption></figure>
+    </div>
+    <p>Cuarto bloque de la fase de estructura y coronación: las instalaciones que en un sitio así nadie esconde. Por la cara de fuera de algunos pilares suben de 2 a 4 líneas por torre, montantes de agua galvanizados y bajantes de desagüe de PVC, sujetas con abrazaderas. En cada piso sale una derivación que rodea el pilar y entra en la chapa de la caravana más cercana. La mitad de las caravanas que se quedan sin tubería propia cogen el agua de una vecina con una manguera floja colgada entre las dos. Al pie, cada bajante acaba en una arqueta de hormigón y cada montante en una toma con su llave de volante rojo. Las afueras también llevan.</p>
+    <div class="note"><b>Nota técnica</b>Todo se decide sobre la geometría real, no sobre la rejilla. Cada pilar se puntúa (más papeletas los altos; fuera los que tienen una escalera al lado) y la línea va por su cara exterior: así queda fuera de las cruces de arriostramiento, que van en el plano de fachada, y de las uniones atornilladas, que miran a la torre. Su altura se recorta contra vigas, ménsulas y pasarelas. Para saber dónde entra una derivación, se lanza un rayo contra la malla de la caravana en su propio espacio de pieza y solo vale si da en chapa casi vertical: si cae en una ventana, la puerta o una rueda, prueba unos centímetros a cada lado. Al llevarlo a la caché apareció un fallo de fondo: el paso que quitaba el suelo propio de cada generador borraba toda la geometría del suelo que no fuera cable, y con las afueras encendidas ninguna tubería llegaba al render.</div>
+    <div class="facts"><span>49 líneas en el parque</span><span>22 en las afueras</span><span>120 derivaciones</span><span>7 mangueras</span><span>558 abrazaderas</span><span>0,08 s de cocinado</span><span>18 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M6</span><span>3 dic 2026</span></div>
