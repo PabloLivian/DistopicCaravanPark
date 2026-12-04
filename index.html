@@ -168,9 +168,9 @@
   </header>
 
   <section class="stats" aria-label="Cifras del proyecto">
-    <div class="stat"><b>M7</b><span>Fase siguiente</span></div>
+    <div class="stat"><b>M7</b><span>Fase en curso</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>931</b><span>Sliders creados</span></div>
+    <div class="stat"><b>973</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); siguiente, M7 (vida)</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); M7 (vida) en curso: props nuevos para el suelo, el 4 dic</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M7</span><span>4 dic 2026</span></div>
+    <h3>Vida en el suelo: palés, neumáticos, depósitos y garrafas</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b1_props.webp" data-full="capturas/m7_b1_props.full.webp" width="900" height="506" alt="Render de la hoja de revisión sobre suelo gris: al fondo, contra una pared, tablones de madera vieja y chapas onduladas oxidadas apoyados; en medio, depósitos de plástico blanco translúcido de mil litros dentro de jaulas de tubo, uno de ellos apilado sobre otro y otro sin jaula, todos sobre palés; delante, neumáticos sueltos y en pilas, y en primer plano palés de madera con la veta marcada en cada tabla"><figcaption>Los props nuevos: tablones y chapas apoyados, depósitos IBC, neumáticos y palés</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b1_garrafas.webp" data-full="capturas/m7_b1_garrafas.full.webp" width="900" height="328" alt="Vista desde arriba con sol: depósitos IBC con su jaula proyectando sombras de cuadrícula sobre el suelo y, delante, garrafas de plástico de 25 litros en fila, azul, blanca, verde y roja, una naranja junto a un cubo rojo y un cubo negro con otros metidos dentro; el plástico se ve apagado por el sol y con polvo"><figcaption>Garrafas y cubos con el plástico apagado por el sol y polvo; las jaulas de los depósitos dibujan su sombra</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b1_madera_antes_ahora.webp" data-full="capturas/m7_b1_madera_antes_ahora.full.webp" width="900" height="238" alt="Comparación en dos franjas de la misma fila de cuatro palés: arriba, rotulado antes, la madera es de un color marrón claro plano, como cartón; abajo, rotulado ahora, cada tabla tiene su veta a lo largo, su propio tono gris o pardo y polvo"><figcaption>La madera antes y ahora: cada tabla con su veta y su tono</figcaption></figure>
+    </div>
+    <p>Empieza la fase de «vida»: el suelo del parque tiene que parecer usado. Llegan cinco objetos nuevos a la biblioteca de trastos, todos con sus variaciones: palés de madera sueltos o apilados, neumáticos en pila o de canto contra la pared, depósitos de plástico de mil litros en su jaula, garrafas y cubos de colores, y tablones y chapas apoyados en las paredes. La biblioteca pasa de 20 a 40 piezas. El parque ya sabe dónde ponerlos: siempre en el suelo, pegados a la fachada de la caravana de delante, nunca tapando una puerta y, si son altos, nunca delante de una ventana; los tablones, solo contra chapa. Se verán en los renders del parque cuando se vuelva a congelar al terminar esta fase.</p>
+    <div class="note"><b>Nota técnica</b>El hueco de cada objeto se calcula contra la fachada real, no contra la rejilla: en el espacio de la pieza de la caravana de delante se lanzan rayos a nueve alturas y en nueve posiciones a lo largo del hueco, y cada rayo dice a qué distancia está la chapa y si lo que toca es cristal, marco, puerta o una luz. Así un depósito se acerca hasta 5 cm de la pared sin tapar una ventana, y los tablones apoyados se alinean con la chapa y la tocan con la cabeza. La madera tiene su propio truco: los objetos son instancias giradas, así que la veta no puede ir en el espacio del mundo. El generador escribe en cada cara la dirección de su tabla (su arista más larga) y marca las testas, y el material estira el ruido a lo largo de esa dirección en el espacio de la pieza, con un tono distinto para cada tabla.</div>
+    <div class="facts"><span>5 objetos nuevos</span><span>40 piezas en la biblioteca de trastos</span><span>93 en el parque y 42 en las afueras</span><span>18 ms de cocinado</span><span>42 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M6</span><span>4 dic 2026</span></div>
