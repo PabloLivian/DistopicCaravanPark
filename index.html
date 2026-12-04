@@ -168,7 +168,7 @@
   </header>
 
   <section class="stats" aria-label="Cifras del proyecto">
-    <div class="stat"><b>M6</b><span>Fase en curso</span></div>
+    <div class="stat"><b>M7</b><span>Fase siguiente</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
     <div class="stat"><b>931</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 5 de 8 hechas; M6, estructura y coronación, en curso (bloques 1 a 5, uniones atornilladas, imperfección, El Tejado, tuberías y acometidas, cerrados entre el 30 nov y el 4 dic)</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); siguiente, M7 (vida)</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M6</span><span>4 dic 2026</span></div>
+    <h3>Cierre de la estructura y la coronación: revisión del parque entero</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b6_drone_n_atardecer.webp" data-full="capturas/m6_b6_drone_n_atardecer.full.webp" width="900" height="506" alt="Render al atardecer desde un dron al sur del parque: las torres de caravanas en primer plano, rematadas por mástiles de antena finos con una baliza roja en la punta y parabólicas grandes; a la izquierda la torre de agua con su estrella, detrás el lago con el sol poniéndose, el llano con matorral, la ciudad futurista en silueta y la montaña con la torre antena; a la derecha, la fortaleza"><figcaption>Toma 01 al atardecer: mástiles y parabólicas rompen la silueta plana de las torres</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b6_drone_n_anochecer.webp" data-full="capturas/m6_b6_drone_n_anochecer.full.webp" width="900" height="506" alt="El mismo plano de dron de noche: cielo azul oscuro con un hilo naranja sobre el horizonte, la ciudad encendida al fondo con torres de luces azules y rosas, y en el parque ventanas cálidas, conos de luz de las farolas sobre el suelo y las balizas rojas en lo alto de los mástiles"><figcaption>El mismo plano de noche: las balizas marcan la punta de cada mástil</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m6_b6_contrapicado_anochecer.webp" data-full="capturas/m6_b6_contrapicado_anochecer.full.webp" width="900" height="506" alt="Contrapicado de noche bajo una torre de caravanas: pilares de acero y vigas sostienen plataformas de rejilla con caravanas encima; por un pilar sube una tubería y en lo alto asoma una pasarela con barandillas y una baliza roja; a la derecha un cable cruza el cielo"><figcaption>Contrapicado de noche: vigas, montantes y cables desde abajo</figcaption></figure>
+    </div>
+    <p>Sexto y último bloque de la fase de estructura y coronación. Esta vez no se añade nada: se revisa todo lo que han traído los cinco bloques anteriores. Las 138 puertas de los pisos altos, en el parque y en las afueras, siguen llegando al suelo por pasarelas y escaleras, aunque ahora las caravanas estén algo torcidas. Nada flota, y cambiar las semillas del clutter, las tuberías, las acometidas o la coronación no mueve ninguna caravana ni la renumera: la 56-K sigue siendo la misma. La revisión encontró algunos choques pequeños (uniones atornilladas metidas en el larguero de una pasarela, placas base donde dos pilares se solapan, una manguera contra un marco de ventana) que quedan apuntados para más adelante. Con los renders de cierre se mide también lo que costará la cinemática: unos 2 minutos y 45 segundos por fotograma en el plano del dron de noche.</p>
+    <div class="note"><b>Nota técnica</b>La revisión es otra red procedural, que lee exactamente lo mismo que el render. Cada pieza se etiqueta con su familia (unidades, estructura, tuberías, cables, equipamiento…) y, en un bucle con una vuelta por familia, se mide la distancia de cada punto a todo lo que no es de su familia: una pieza cuyo punto más cercano queda a más de unos centímetros de cualquier otra cosa flota. Los choques salen de un análisis de intersecciones entre las instalaciones nuevas y lo que la gente pisa o habita. La accesibilidad es un camino más corto por el grafo de pasarelas y escaleras desde cada puerta, y el determinismo, comparar la posición y la pieza de cada caravana, por su identificador, antes y después de cambiar las semillas.</div>
+    <div class="facts"><span>138 de 138 puertas altas accesibles</span><span>0 piezas flotando</span><span>3,2 s de cocinado del generador</span><span>165 s por fotograma (dron de noche)</span><span>Fase M6 terminada</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M6</span><span>4 dic 2026</span></div>
