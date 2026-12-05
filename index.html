@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>M7</b><span>Fase en curso</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>973</b><span>Sliders creados</span></div>
+    <div class="stat"><b>983</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); M7 (vida) en curso: props nuevos para el suelo, el 4 dic</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); M7 (vida) en curso: props nuevos para el suelo, el 4 dic, y trastos agrupados en montones, el 5 dic</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M7</span><span>5 dic 2026</span></div>
+    <h3>Montones con sentido: los trastos se agrupan donde la gente los dejaría</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b2_fachada.webp" data-full="capturas/m7_b2_fachada.full.webp" width="900" height="418" alt="Vista desde arriba en el visor, sin materiales: una caseta de obra blanca bajo una pasarela de la torre; contra su fachada, en el suelo, dos pilas de cajas de madera de tres y cuatro alturas y, en la otra esquina, un montoncito de cajas con un cubo encima; detrás, un pilar sobre su placa base con la cruz de arriostramiento"><figcaption>Contra las fachadas, los montones grandes: cajas apiladas y piezas pequeñas encima o delante</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b2_puesto.webp" data-full="capturas/m7_b2_puesto.full.webp" width="900" height="418" alt="Pared de chapa ondulada verde de un puesto, en el visor: contra ella, cajas de madera apiladas en escalón, la de arriba con una pila de tres cubos y otra caja baja con dos cubos; al fondo, junto a otro puesto, un montón de cajas más alto"><figcaption>Junto a los puestos, montones medianos contra la chapa, con piezas que pegan con su oficio</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b2_pilar_escalera.webp" data-full="capturas/m7_b2_pilar_escalera.full.webp" width="900" height="208" alt="Dos vistas a pie de suelo: a la izquierda, al pie de un pilar sobre su zapata, dos cajas de madera y una pila de tres cubos; a la derecha, dos bidones debajo del primer tramo de una escalera de núcleo, sin tocar los peldaños"><figcaption>Montoncitos de dos o tres piezas al pie de un pilar y bajo el primer tramo de una escalera</figcaption></figure>
+    </div>
+    <p>Hasta ahora los trastos del suelo salían de uno en uno, repartidos como confeti. Ahora se agrupan como los dejaría la gente: montones grandes contra las fachadas de las caravanas, medianos detrás y a los lados de los puestos, con piezas que pegan con su oficio, y montoncitos de dos o tres piezas al pie de los pilares y debajo del primer tramo de las escaleras. Nunca delante de una puerta, de un mostrador ni de la entrada de una pasarela, y siempre con 0,8 m de paso. En los rellanos de las escaleras, las esquinas que el pilar dejaba siempre vacías ya se llenan, y en las afueras hay menos, para que la densidad baje hacia fuera.</p>
+    <div class="note"><b>Nota técnica</b>Cada montón nace de un «tramo»: un punto orientado hacia la pared, con su ancho, su fondo y un tope de altura. Hay cuatro fuentes de tramos: las fachadas (el hueco de suelo junto a cada unidad), los puestos (una línea medida con rayos contra su chapa real), los pilares (el lado libre de cada zapata) y las escaleras (bajo el primer tramo, con la altura que deja la zanca). Un solo wrangle, <code>pile_fill</code>, los llena todos: elige un tema, pone una fila de piezas grandes contra la pared, apila encima mientras quepa bajo el tope y añade piezas pequeñas delante, comprobando cada una contra las demás con su caja real. Un montoncito que se queda en una sola pieza se borra entero: un bidón suelto al pie de un pilar no parece un montón. En los rellanos, el pilar de esquina caía dentro de cada hueco; ahora cada esquina es una franja de 44 × 80 cm entre el pilar y las entradas de las pasarelas.</div>
+    <div class="facts"><span>66 montones en el parque</span><span>202 piezas en el suelo</span><span>58 en los rellanos</span><span>46 en las afueras</span><span>0,26 s de cocinado</span><span>10 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M7</span><span>4 dic 2026</span></div>
