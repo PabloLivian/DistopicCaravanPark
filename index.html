@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>M7</b><span>Fase en curso</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>983</b><span>Sliders creados</span></div>
+    <div class="stat"><b>999</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); M7 (vida) en curso: props nuevos para el suelo, el 4 dic, y trastos agrupados en montones, el 5 dic</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); M7 (vida) en curso: props nuevos para el suelo, el 4 dic, trastos agrupados en montones, el 5 dic, y suelo vivo (hierbajos y cascotes), el 12 dic</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M7</span><span>12 dic 2026</span></div>
+    <h3>Suelo vivo: hierbajos y cascotes donde nadie barre</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b3_hierbajos.webp" data-full="capturas/m7_b3_hierbajos.full.webp" width="900" height="506" alt="Hoja de revisión renderizada con luz de día sobre un suelo gris: en primer plano, romazas de hojas anchas verdes y amarillentas y hojas secas sueltas; detrás, dientes de león con flor amarilla, matas de hierba seca y tallos altos de hierba muerta; al fondo, la fila de escombros escaneados y los cascotes; a la izquierda asoma la figura de 1,8 m"><figcaption>Seis plantas escaneadas, 50 variantes, con translucidez: la luz pasa a través de las hojas</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b3_cascotes.webp" data-full="capturas/m7_b3_cascotes.full.webp" width="900" height="506" alt="La misma hoja vista desde el otro lado: en primer plano, tres filas de trozos de hormigón roto ordenados por tamaño, de 5 a 40 cm, varios con esperas de armadura oxidada que salen de la rotura; detrás, los escombros escaneados (bloques de hormigón y un ladrillo rojo) y las filas de hierbajos; a la derecha, la figura de 1,8 m"><figcaption>Cascotes en tres tamaños: hormigón roto procedural, algunos con la armadura a la vista, junto a los escaneados</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b3_parque_visor.webp" data-full="capturas/m7_b3_parque_visor.full.webp" width="900" height="418" alt="Vista del parque en el visor, sin materiales: al pie de dos pilares IPE sobre sus zapatas crecen hierbajos y una mata alta de hierba muerta; otros salpican la tierra junto a un contenedor naranja y bajo una escalera metálica con dos bidones debajo; en primer plano cruza la diagonal de un arriostramiento"><figcaption>En el parque: hierbajos al pie de los pilares, contra las fachadas y bajo las escaleras</figcaption></figure>
+    </div>
+    <p>El suelo del parque estaba demasiado limpio para un sitio donde nadie barre. Ahora crecen hierbajos donde crecerían de verdad: al pie de los pilares y de las zapatas, contra las fachadas y los puestos, a la sombra de las escaleras y las pasarelas, y en el borde de las calles, donde la tierra pisada da paso a la tierra suelta. Entre ellos hay cascotes: trozos de hormigón y de ladrillo, algunos con la armadura oxidada asomando. Las plantas y parte de los escombros son escaneos de Megascans; el resto del hormigón roto es procedural. Nunca crecen en una puerta, en la entrada de una escalera ni en medio del paso. Aún no salen en los renders del parque: llegarán con la caché nueva al cerrar esta fase.</p>
+    <div class="note"><b>Nota técnica</b>Cada sitio del suelo recibe una puntuación según lo que tiene alrededor (un pilar, una fachada, un techo bajo, el borde de un camino), y el tipo de sitio decide qué crece: bajo una escalera, plantas rastreras y bajas; al pie de un pilar, romazas y hierba alta; en los bordes, hierba seca. Cada planta se copia a su tamaño real, con un margen pequeño, y nunca más alta que el hueco donde está. Los cascotes procedurales salen de fracturar una losa y un bloque de hormigón: la fractura marca las caras nuevas con un atributo, y el material lo lee para pintar ahí la pasta clara con el árido a la vista, mientras las caras de fuera quedan sucias. Un detalle que costó encontrar: la máscara de opacidad de las plantas escaneadas solo viene en el canal rojo, y leída como color dejaba las hojas medio transparentes. Las piezas se apoyan en el relieve del suelo con un rayo vertical, sin aplanarlo.</div>
+    <div class="facts"><span>838 piezas en el parque</span><span>1.175 en las afueras</span><span>50 hierbajos escaneados</span><span>36 cascotes procedurales</span><span>13 materiales</span><span>16 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M7</span><span>5 dic 2026</span></div>
