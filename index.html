@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>M7</b><span>Fase en curso</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>999</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.010</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); M7 (vida) en curso: props nuevos para el suelo, el 4 dic, trastos agrupados en montones, el 5 dic, y suelo vivo (hierbajos y cascotes), el 12 dic</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); M7 (vida) en curso: props nuevos para el suelo, el 4 dic, trastos agrupados en montones, el 5 dic, suelo vivo (hierbajos y cascotes) y lonas de sombraje, el 12 dic</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M7</span><span>12 dic 2026</span></div>
+    <h3>Lonas de sombraje: tela simulada una vez, colgada en diez sitios</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b5_lonas.webp" data-full="capturas/m7_b5_lonas.full.webp" width="900" height="506" alt="Render de día sobre un suelo gris: cuatro lonas del parque en fila, sacadas de su sitio para revisarlas. A la izquierda, una lona azul sobre dos palos, uno sujeto con un neumático relleno y un viento a una estaca; luego, una lona verde baja e inclinada; después, una azul sobre palos con un neumático y un cubo; a la derecha, otra azul sobre dos cubos de hormigón. Cada una deja su sombra en el suelo"><figcaption>Una lona de cada clase, con sus palos, cubos, neumáticos y vientos, fuera del parque para juzgar el material</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b5_ojales.webp" data-full="capturas/m7_b5_ojales.full.webp" width="900" height="506" alt="Primer plano de la esquina de una lona azul descolorida: el dobladillo con su cordón en relieve, el refuerzo de la esquina, ojales metálicos oscuros a lo largo del borde y dos ataduras de cuerda amarilla que pasan por ellos; la superficie tiene marcas de doblado tenues y zonas más gastadas"><figcaption>Dobladillo, refuerzo, ojales y marcas de doblado: todo en el material, sin texturas</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b5_parque_visor.webp" data-full="capturas/m7_b5_parque_visor.full.webp" width="900" height="488" alt="Vista del visor, sin materiales: una lona azul con pliegues sale del alero de un puesto de madera y llega a dos palos de tubo plantados en la calle, cada uno con un viento tenso hasta una estaca en el suelo; al fondo, pilares, una caravana y una escalera metálica"><figcaption>En el parque: del alero de un puesto a dos palos con sus vientos</figcaption></figure>
+    </div>
+    <p>El parque ya tiene sombra hecha a mano: diez lonas de obra, azules, verdes o grises y descoloridas por el sol, delante de los puestos de la calle y de la plaza, en la puerta de alguna caravana de planta baja y en los rellanos de las caravanas más altas, que se ven desde el dron. Cada lona se ata a lo que tiene cerca: el alero, el techo, un pilar o la barandilla, y donde no hay nada, a palos de andamio o de madera clavados en el suelo, metidos en un cubo de hormigón o en un neumático relleno, con vientos a una estaca. Nunca cuelga por debajo de 2,05 m, nunca tiene nada encima y ningún cable la cruza. Los trastos y los hierbajos esquivan los palos. Como el resto de esta fase, aún no sale en los renders del parque: llegará con la caché nueva al cerrarla.</p>
+    <div class="note"><b>Nota técnica</b>La tela es la primera simulación del proyecto, y se hace una sola vez. En la biblioteca, Vellum deja caer ocho lonas de distintos tamaños y holguras con las cuatro esquinas fijas, y de cada una se guarda solo cuánto se aparta de la lona plana en cada punto. El parque no simula nada: para cada sitio elige la caída que no baja de la altura libre, la estira entre sus cuatro amarres reales y le suma esa diferencia, así que cocina en milisegundos y la tela conserva sus pliegues. El material trabaja en metros de lona: el generador le pasa el tamaño de cada una, cuánto se embolsa y cuántos ojales lleva cada borde, y con eso dibuja el dobladillo, los ojales en el mismo sitio que las ataduras, la trama y las marcas de doblado. La suciedad y el agua solo se acumulan en lo hondo de las bolsas, y la tela deja pasar algo de luz: vista desde abajo a contraluz, sale azul y no gris.</div>
+    <div class="facts"><span>10 lonas en el parque</span><span>4 en las afueras</span><span>8 caídas simuladas con Vellum</span><span>18 palos, 12 cubos y 2 neumáticos</span><span>3 materiales procedurales</span><span>11 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M7</span><span>12 dic 2026</span></div>
