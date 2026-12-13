@@ -168,7 +168,7 @@
   </header>
 
   <section class="stats" aria-label="Cifras del proyecto">
-    <div class="stat"><b>M7</b><span>Fase en curso</span></div>
+    <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
     <div class="stat"><b>1.010</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 6 de 8 hechas; M6, estructura y coronación, terminada el 4 dic (uniones atornilladas, imperfección, El Tejado, tuberías, acometidas y revisión); M7 (vida) en curso: props nuevos para el suelo, el 4 dic, trastos agrupados en montones, el 5 dic, suelo vivo (hierbajos y cascotes) y lonas de sombraje, el 12 dic</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 7 de 8 hechas; M7, vida, terminada el 13 dic (props nuevos para el suelo, trastos agrupados en montones, suelo vivo con hierbajos y cascotes, lonas de sombraje y revisión del parque entero); falta M8, escena viva, que va justo antes de la cinemática</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M7</span><span>13 dic 2026</span></div>
+    <h3>Cierre de la vida: el parque entero con trastos, hierbajos y lonas</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b6_antes_ahora.webp" data-full="capturas/m7_b6_antes_ahora.full.webp" width="900" height="506" alt="Hoja de cuatro renders al atardecer. Arriba, la plaza a pie de calle, con el puesto PARTS &amp; TIRES a la izquierda y torres de caravanas detrás, antes y después: casi iguales. Abajo, una calle bajo una escalera metálica, antes y después: después hay más palés, tablones apoyados contra una caravana, garrafas, cascotes y matas de hierba al pie de los pilares"><figcaption>Antes de esta fase y con ella. Arriba, la plaza: casi no cambia. Abajo, la calle: palés, tablones apoyados, garrafas, cascotes y hierbajos</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b6_lona.webp" data-full="capturas/m7_b6_lona.full.webp" width="900" height="506" alt="Render al atardecer de un puesto de chapa iluminado por dentro, con baldas llenas de botes y cajas y el rótulo PORTLAND AVE MARKET sobre el alero; una lona clara baja desde el alero hacia dos palos delante del puesto, con una bolsa y un pliegue; detrás, caravanas apiladas, una con un grafiti"><figcaption>Una lona delante de un puesto: baja desde el alero hacia los palos, así que el rótulo queda a la vista y el agua escurre</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m7_b6_dron.webp" data-full="capturas/m7_b6_dron.full.webp" width="900" height="506" alt="Plano de dron al atardecer: el parque de torres de caravanas en primer plano, con luces cálidas en puertas y núcleos de escalera y conos de luz de las farolas en el suelo; a la izquierda la torre de agua y el lago con el sol poniéndose; al fondo, el valle con pinos, la ciudad con sus rascacielos, la montaña con la antena y la fortaleza a la derecha"><figcaption>El parque desde el dron, con la caché nueva</figcaption></figure>
+    </div>
+    <p>Las cuatro partes de esta fase (los trastos nuevos, los montones, el suelo vivo y las lonas) llegan por fin a los renders: el parque se vuelve a cachear con todo. Desde la calle se nota: palés, tablones y chapas apoyados en las fachadas, garrafas, cascotes y hierbajos al pie de los pilares, y la estructura se sigue leyendo. Desde la plaza casi no cambia, porque en ese encuadre no hay fachadas de planta baja ni pilares cerca. La revisión del parque entero encontró tres fallos, arreglados antes de cerrar: una lona entre dos puestos tapaba el rótulo de uno, los pies de los palos de las lonas no tocaban el suelo y algunas cajas metían la tapa bajo la carrocería de la caravana de delante.</p>
+    <div class="note"><b>Nota técnica</b>La revisión es automática. Cada pieza nueva se cruza con las pasarelas, las caravanas y los puestos (análisis de intersección), y cada choque se clasifica por la forma de sus puntos. Si todos quedan a menos de 2 cm de la base de la pieza, es un apoyo: una caja sobre la rejilla. Si forman una línea fina a la altura del techo, es el canto de una lona atado al techo. Lo demás es un choque de verdad. Así salieron las cajas: el perfil de la fachada se medía con rayos a 10, 35 y 60 cm, y una caja de 42 cm solo usaba los dos de abajo, que pasan bajo la carrocería y dan en el chasis, más metido. Ahora hay un rayo cada 5 cm hasta 65 cm, así que siempre hay uno justo por encima de la tapa. Las lonas de delante de un puesto bajan ahora del alero a palos más bajos, y las de entre dos puestos solo se ponen si los dos aleros están a la misma altura (en este parque, ninguna). Cambiar las semillas de los trastos, el suelo vivo y las lonas no mueve ni una caravana.</div>
+    <div class="facts"><span>141 contactos revisados</span><span>1 roce de 1 cm</span><span>10 lonas: 5 en rellanos, 3 en puestos y 2 en entradas</span><span>846 hierbajos y cascotes en el parque</span><span>3,7 s de cocinado del generador</span><span>Unos 4 min por render a pie de calle</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M7</span><span>12 dic 2026</span></div>
