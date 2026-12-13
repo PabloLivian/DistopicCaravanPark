@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>1.010</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.041</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -186,7 +186,7 @@
     <li class="done"><span class="n">6</span>HDA e interfaz<span class="st">Hecha · 84 sliders, 3 presets</span></li>
     <li class="done"><span class="n">7</span>Lookdev y luz<span class="st">Hecha · 2 ambientes</span></li>
     <li class="done"><span class="n">8</span>Desgaste y detalle fino<span class="st">Hecha · 10 bloques, sin LOD</span></li>
-    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 7 de 8 hechas; M7, vida, terminada el 13 dic (props nuevos para el suelo, trastos agrupados en montones, suelo vivo con hierbajos y cascotes, lonas de sombraje y revisión del parque entero); falta M8, escena viva, que va justo antes de la cinemática</span></li>
+    <li class="doing"><span class="n">M</span>Mejoras de la revisión<span class="st">En curso · 7 de 8 hechas; M7, vida, terminada el 13 dic (props nuevos para el suelo, trastos agrupados en montones, suelo vivo con hierbajos y cascotes, lonas de sombraje y revisión del parque entero); M8, escena viva, en curso: el humo de los bidones, hecho el 13 dic; el dron de primer plano, en curso; falta el paso del atardecer al anochecer</span></li>
     <li class="todo"><span class="n">9</span>Visualizador procedural<span class="st">Pendiente</span></li>
     <li class="todo"><span class="n">10</span>Cinemática<span class="st">Pendiente</span></li>
   </ol>
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · M8</span><span>13 dic 2026</span></div>
+    <h3>Humo: tres bidones con fuego y una sola simulación</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/m8_b3_humo_dron_noche.webp" data-full="capturas/m8_b3_humo_dron_noche.full.webp" width="900" height="975" alt="Arriba, plano de dron de noche: el parque de torres de caravanas con luces cálidas, la ciudad iluminada al fondo bajo un cielo azul con un hilo naranja en el horizonte, el lago a la izquierda y la torre de agua; en la calle se ven dos pequeños fuegos con su charco de luz naranja en el suelo. Abajo, tres recortes ampliados: al suroeste, un bidón con su llama junto a un contenedor y una columna de humo oscuro que sube inclinada; en la plaza, las torres tapan el bidón; al este, otro bidón con llama en las afueras, junto a la valla"><figcaption>El dron de noche y los tres bidones ampliados: dos se ven con su llama; el de la plaza queda para los planos de calle</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m8_b3_humo_llama.webp" data-full="capturas/m8_b3_humo_llama.full.webp" width="900" height="353" alt="Tres recortes del mismo bidón de noche, en una calle con escaleras metálicas y un contenedor oxidado delante. En el primero, el humo oscuro tapa la llama y solo se ve un resplandor; en el segundo, sin humo, se ve una llama amarilla y naranja de un metro; en el tercero, con el humo aclarado, se ven la llama y la columna de humo oscuro encima"><figcaption>La llama a través del humo: antes, sin humo (diagnóstico) y con el humo caliente aclarado</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/m8_b3_humo_penacho.webp" data-full="capturas/m8_b3_humo_penacho.full.webp" width="900" height="506" alt="Cuatro vistas del visor de Houdini sobre fondo negro y una rejilla: la columna de humo blanca sale de un bidón, sube y se inclina hacia la derecha dentro de la caja del dominio de la simulación; en tres fotogramas seguidos la forma apenas cambia y en el cuarto, diez segundos después, la columna se ha retorcido de otra manera"><figcaption>La columna de lado al viento en tres fotogramas seguidos y diez segundos después: se mueve sin saltos</figcaption></figure>
+    </div>
+    <p>La escena empieza a moverse. En la calle hay tres bidones con fuego, con su llama, su columna de humo y su luz: uno en la plaza, para los planos a pie de calle, y dos donde el dron ve el bidón y la llama, no solo el humo. El humo se inclina hacia el lago, como el viento que riza el agua, y se tumba más cuanto más sube, porque arriba sopla más que entre las torres. De noche la llama se ve a través del humo y el suelo de alrededor queda iluminado; de día el fuego apenas se nota. El sitio de cada bidón lo elige el propio sistema: calle pisada, nada encima en el camino del humo, suelo llano y, para los del dron, a la vista de la cámara.</p>
+    <div class="note"><b>Nota técnica</b>Hay una sola simulación de Pyro, de 600 fotogramas, y los tres humos la leen desfasados 25 fotogramas cada uno, desde la parte en que la columna ya se ha asentado: parecen tres fuegos distintos y cuestan uno. El viento no es el uniforme del solver: es un campo que crece con la altura (ley potencial, como el viento real sobre un terreno con obstáculos) y que empuja la velocidad del humo sin frenar su flotación. La llama no se veía porque el humo más denso nace justo en ella: midiendo la opacidad a lo largo de una línea que cruza el fuego, solo salía el 9 % de su luz. La caché de render aclara el humo caliente (y quita la velocidad, que no hace falta para el render) y deja pasar el 80 %. La luz de cada bidón no ilumina el humo, que si no se quemaba en blanco junto a la boca. Para elegir los sitios, cada punto del suelo se prueba con rayos: el pasillo del penacho, la línea de vista desde la cámara y doce rayos alrededor del canto del bidón para que no quede flotando en el relieve.</div>
+    <div class="facts"><span>1 simulación de 600 fotogramas</span><span>3 bidones, 25 fotogramas de desfase</span><span>Vóxel de 10 cm</span><span>Caché de render de 616 MB</span><span>+10 % de render en el dron (2 min 54 s → 3 min 11 s)</span><span>31 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M7</span><span>13 dic 2026</span></div>
