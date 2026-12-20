@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>1.041</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.119</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · Suelo</span><span>20 dic 2026</span></div>
+    <h3>Suelo de hormigón: losas rotas, charcos y hierbajos en las grietas</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/hormigon_calle.webp" data-full="capturas/hormigon_calle.full.webp" width="900" height="506" alt="Render de día a pie de calle: un suelo de losas de hormigón gris con juntas rectas, grietas y escalones; grandes charcos con el cielo reflejado y el agua algo rizada; a la derecha, una losa rota en trozos con cachos sueltos y hierbajos que salen de las grietas; al fondo, un bidón con fuego y humo, un contenedor oxidado con el rótulo RACCOON INDUSTRIES, caravanas, postes de madera y el cercado con el valle y los pinos detrás"><figcaption>A pie de calle: juntas, grietas, charcos que reflejan el cielo y hierbajos en las roturas</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/hormigon_concepto_vs_render.webp" data-full="capturas/hormigon_concepto_vs_render.full.webp" width="900" height="253" alt="Dos imágenes de la misma vista alta, una al lado de otra. A la izquierda, el concepto hecho con IA sobre nuestro render: hormigón sucio y mojado con muchos charcos brillantes, barro y papeles; a la derecha, el render: losas con roña, manchas de barro, charcos, un hueco con agua y cachos sueltos; en las dos, un contenedor, un poste, una escalera y una caravana bajo una pasarela de rejilla"><figcaption>El concepto del suelo, hecho con IA sobre nuestra vista alta (izquierda), y el render (derecha)</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/hormigon_hueco.webp" data-full="capturas/hormigon_hueco.full.webp" width="900" height="506" alt="Primer plano de un hueco en el hormigón: varias losas rotas en trozos dentados, con escalones de pocos centímetros, rodean un agujero de tierra marrón con piedras, ramitas y una mata seca; a lo largo de las grietas hay líneas de fisuras finas; abajo a la izquierda, junto a un charco, crecen romazas de hojas anchas y matas de hierba"><figcaption>Un hueco hasta la tierra, con piedras y una mata seca; las losas de alrededor ceden hacia él</figcaption></figure>
+    </div>
+    <p>Dentro del cercado, la tierra pisada pasa a ser hormigón, como en el concepto: losas de cinco metros con sus juntas, la mitad agrietadas y algunas hechas trizas donde más se pisa, con escalones de pocos centímetros entre trozos y charcos en las losas hundidas. En las calles y la plaza hay 48 huecos donde el hormigón ha saltado hasta la tierra, con barro, agua, cascotes, piedras y algún matojo; alrededor quedan cachos sueltos, y en las grietas y las juntas crecen hierbajos a tramos, que sustituyen a los del suelo de antes. Nada de lo construido se mueve: el suelo se adapta a los pilares, las escaleras y los puestos, y ningún hueco cae delante de una puerta o de una entrada. Los bidones con fuego buscan ahora una losa entera y llana, y su metal parece quemado de verdad: casi negro, con hollín arriba y óxido oscuro abajo.</p>
+    <div class="note"><b>Nota técnica</b>Cada losa se trocea con una fractura Voronoi según su clase de rotura, y después cada trozo decide cómo asienta: si tiene algo encima se queda quieto, y si no se hunde, se levanta o se inclina unos centímetros; los que bordean un hueco ceden hacia él, y en algunos de los hundidos se queda el agua. Todo el suelo, con sus cachos y sus hierbajos, sale por una caché propia en vez de entrar en la del parque: el material necesita unos 25 atributos (si es calle, si está mojado, cuánto se ha hundido cada trozo, a qué altura llega el agua) que, en la caché general, habrían viajado a cada pieza del parque. El color se ajustó midiendo el concepto: la misma proporción de rojo, verde y azul en los píxeles del suelo. Y el agua refleja más que la real (índice 1,8 en vez de 1,33), porque con el valor físico los charcos casi no se veían desde arriba.</div>
+    <div class="facts"><span>625 losas y 48 huecos</span><span>7.337 cachos y 2.583 hierbajos</span><span>491.130 caras en una caché de 23 MB</span><span>Fuera el suelo vivo de antes</span><span>78 sliders nuevos y 26 controles del material</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · M8</span><span>13 dic 2026</span></div>
