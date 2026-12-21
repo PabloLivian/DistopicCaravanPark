@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>1.138</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.145</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · Revisión</span><span>21 dic 2026</span></div>
+    <h3>Menos óxido donde sobraba: pasarelas y contenedores</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_oxido_pasarelas_dron.webp" data-full="capturas/revision_oxido_pasarelas_dron.full.webp" width="900" height="934" alt="Dos vistas aéreas de día del parque, una encima de otra. Arriba, antes: las pasarelas, escaleras y barandillas de casi todas las torres se ven naranjas de óxido. Abajo, ahora: el mismo encuadre con las pasarelas en gris, verde y azul grisáceo, y las caravanas y contenedores destacando sobre ellas"><figcaption>Arriba, antes; abajo, ahora: las pasarelas dejan de teñir de naranja las torres</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_oxido_contenedores.webp" data-full="capturas/revision_oxido_contenedores.full.webp" width="900" height="1016" alt="Dos renders de día del mismo contenedor verde. Arriba, antes: una franja maciza de óxido de más de medio metro cubre toda la parte baja. Abajo, ahora: la chapa llega verde casi hasta el suelo y solo el larguero de abajo tiene desconchones y óxido a trozos"><figcaption>Arriba, antes; abajo, ahora: el óxido se queda en el larguero de abajo</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_oxido_dron_atardecer.webp" data-full="capturas/revision_oxido_dron_atardecer.full.webp" width="900" height="506" alt="Vista aérea del parque al atardecer: torres de caravanas con las ventanas encendidas y luces blancas en las escaleras, dos bidones con fuego, contenedores verde y rojo en primer plano y, al fondo, el sol sobre el lago, la ciudad y la montaña"><figcaption>El parque al atardecer, con el metal más limpio</figcaption></figure>
+    </div>
+    <p>El parque tiene que verse viejo, pero el óxido se había comido dos cosas. En los contenedores subía como una franja maciza de más de medio metro, y las pasarelas eran naranjas de punta a punta, tanto que teñían las torres enteras vistas desde el dron. Ahora los contenedores se oxidan a trozos en el larguero de abajo y las pasarelas solo en las aristas y los encuentros, donde se queda el agua. Al bajar el óxido apareció otro parecido: una parte de las pasarelas iba pintada de minio, una imprimación rojiza que de lejos se confundía con él, y ha pasado al azul grisáceo de las vigas.</p>
+    <div class="note"><b>Nota técnica</b>Los dos excesos tenían la misma causa. El material oxida más lo que está cerca del suelo, y para saberlo mide la altura desde la base de cada pieza. En una caravana funciona; una pasarela mide unos pocos centímetros de alto, así que entera contaba como «parte de abajo». Ahora las pasarelas tienen su propio cálculo de óxido, casi sin esa banda, y los contenedores, una banda más baja, más suave y más débil. Para saber si la rebaja era la pedida, un 80 % como mínimo, no bastaba con mirar: se renderizó el óxido como una máscara aparte y se midió pieza a pieza. La primera prueba quitaba el 97 % y las pasarelas parecían recién compradas, así que hubo que devolver un poco.</div>
+    <div class="facts"><span>Pasarelas: entre un 87 y un 89 % menos de óxido</span><span>Contenedor en primer plano: un 93 % menos</span><span>Solo materiales, sin mover ninguna pieza</span><span>Comprobado de día, al atardecer y de noche</span><span>7 controles nuevos del material</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · Revisión</span><span>21 dic 2026</span></div>
