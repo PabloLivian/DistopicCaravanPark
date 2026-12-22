@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>1.186</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.190</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · Revisión</span><span>22 dic 2026</span></div>
+    <h3>Las tres de la mañana</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_noche_dron.webp" data-full="capturas/revision_noche_dron.full.webp" width="900" height="506" alt="Vista aérea del parque en plena noche: las torres de caravanas con luces blancas en las escaleras y ventanas cálidas, dos bidones con fuego y focos naranjas junto a la valla; alrededor, el campo casi negro, y al fondo la ciudad iluminada bajo un cielo oscuro con estrellas y las colinas en silueta"><figcaption>El parque de madrugada: solo se ve bien lo que tiene luz</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_noche_calle.webp" data-full="capturas/revision_noche_calle.full.webp" width="900" height="506" alt="Render nocturno a pie de calle, bajo una escalera metálica: al fondo, dos bares encendidos con botellas y un neón rosa; entre las torres asoma un trozo de cielo azul oscuro con estrellas, y a la derecha una luz cálida baña una caravana y unas cajas de madera"><figcaption>Desde la calle, el cielo asoma entre las torres</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_noche_estrellas.webp" data-full="capturas/revision_noche_estrellas.full.webp" width="900" height="609" alt="Dos recortes del cielo sobre la ciudad, uno encima de otro. Arriba, las estrellas son manchas blancas grandes y borrosas, como copos de nieve. Abajo, el mismo cielo con puntos finos y las colinas más oscuras que el cielo"><figcaption>Arriba, las estrellas del original; abajo, afinadas</figcaption></figure>
+    </div>
+    <p>El anochecer tenía un hilo naranja en el horizonte, y faltaba la noche de verdad: la hora en la que lo que no tiene una bombilla cerca apenas se adivina. Es un ambiente más, con las mismas luces que el anterior, pero bajo un cielo estrellado y con el campo a una fracción de su brillo. Las colinas pasan a ser una silueta y el parque se convierte en la única mancha de luz a este lado del lago.</p>
+    <div class="note"><b>Nota técnica</b>Las dos primeras pruebas bajaban la exposición y el sol seguía asomando. La razón: el cielo que se veía no era la imagen que iluminaba la escena, sino otro pintado aparte, y su naranja seguía siendo lo más claro por mucho que se oscureciera. La solución fue un cielo nocturno de 360 grados que hace las dos cosas, con dos controles separados: cuánto brilla en la imagen y cuánta luz deja en el suelo. Ese cielo traía otro problema: sus estrellas eran manchas de varios píxeles y en un plano abierto parecía que nevaba. Un script separa el fondo, localiza cada mancha y la cambia por un punto fino en el mismo sitio y del mismo color, con pocas estrellas brillantes y muchas tenues, como en un cielo real.</div>
+    <div class="facts"><span>211.373 estrellas afinadas</span><span>Cielo de 16K, Night Sky HDRI 008 de ambientCG (CC0)</span><span>El campo, entre un cuarto y la mitad de luz que al anochecer</span><span>El anochecer no cambia</span><span>4 controles nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · Revisión</span><span>22 dic 2026</span></div>
