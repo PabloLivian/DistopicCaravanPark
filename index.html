@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>1.148</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.186</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -206,6 +206,20 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · Revisión</span><span>22 dic 2026</span></div>
+    <h3>El campo de fuera: relieve, hierba y una orilla de verdad</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_terreno_dron.webp" data-full="capturas/revision_terreno_dron.full.webp" width="900" height="1018" alt="Dos vistas aéreas de día del parque, una encima de otra. Arriba, antes: el terreno de alrededor es liso, de color mostaza y rosado, con arbustos oscuros repartidos como lunares. Abajo, ahora: el mismo encuadre con hierba a manchas pajizas y verdes, claros de tierra parda, surcos junto a la valla y una senda de bordes irregulares"><figcaption>Arriba, antes; abajo, ahora: el campo deja de ser una superficie lisa</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_terreno_campo.webp" data-full="capturas/revision_terreno_campo.full.webp" width="900" height="1018" alt="Dos renders de día a pie de campo con el parque al fondo, uno encima de otro. Arriba, antes: suelo liso amarillento con unos pocos arbustos iguales y un pino. Abajo, ahora: matas de hierba seca con hojas sueltas, arbustos de varios tamaños, piedras y claros de tierra"><figcaption>Arriba, antes; abajo, ahora: el mismo punto de vista, a pie de campo</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_terreno_atardecer.webp" data-full="capturas/revision_terreno_atardecer.full.webp" width="900" height="506" alt="Render al atardecer a pie de campo: la luz rasante enciende las hojas de la hierba seca en tonos dorados entre arbustos oscuros, con las torres del parque iluminadas en el horizonte bajo nubes rosadas y grises"><figcaption>La luz rasante del atardecer entre las hojas</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/revision_terreno_orilla.webp" data-full="capturas/revision_terreno_orilla.full.webp" width="900" height="506" alt="Render de día desde el lago: el agua refleja un pinar denso; entre los pinos y el agua hay una franja con calvas de tierra, matas bajas y una línea de juncos, con la torre de agua y el parque asomando detrás"><figcaption>La orilla desde el agua: tierra, matas y juncos</figcaption></figure>
+    </div>
+    <p>El parque había ganado detalle y lo de fuera se había quedado atrás: un suelo liso de color mostaza con el mismo arbusto repetido. Primero llegó el relieve: ondulación suave, una zanja junto a la valla, rodadas hacia la fortaleza y la torre de agua, montones de tierra y regueros en la ladera. Después, la hierba, a manchas de paja y de verde con claros de tierra entre medias; crece más alta al pie de la valla, donde nadie pisa, y no sale en las rodadas. El matorral tiene ahora tamaños distintos, y la orilla del lago, que parecía un césped, lleva una playa irregular, juncos y matas de ribera.</p>
+    <div class="note"><b>Nota técnica</b>La hierba está modelada hoja a hoja en 34 piezas y repartida como instancias en tres tamaños: matas sueltas cerca, manchas de 5 metros más lejos y de 14 en el fondo, donde una mata ocuparía menos de un píxel. Las hojas son opacas, sin recortes de textura, y apenas pesan: el plano del dron tarda lo mismo con ella que sin ella. Un mismo mapa decide dónde nace la hierba y de qué color es el suelo de debajo, así que las matas nunca salen sobre tierra pelada por casualidad. La orilla dio una lección de escala: añadirle más hierba no cambiaba nada, porque a 550 metros mide dos píxeles; lo que pedía eran plantas altas y manchas de color. Y el relieve se aplica después de repartir las plantas y las rocas, que suben con el suelo sin cambiar de sitio.</div>
+    <div class="facts"><span>354.212 piezas de hierba, juncos y matas</span><span>34 prototipos</span><span>Relieve de 12,5 cm de detalle junto al parque</span><span>1 min 46 s a media resolución, con hierba y sin ella</span><span>38 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · Revisión</span><span>22 dic 2026</span></div>
