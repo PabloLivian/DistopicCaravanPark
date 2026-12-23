@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>1.228</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.238</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -206,6 +206,18 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · Materiales</span><span>23 dic 2026</span></div>
+    <h3>El óxido empieza en algún sitio</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/oxido_v3_antes_ahora.webp" data-full="capturas/oxido_v3_antes_ahora.full.webp" width="900" height="838" alt="Seis renders de día de la misma caravana clásica en dos columnas, antes y ahora, con tres niveles de desgaste. A la izquierda, manchas de óxido repartidas por la pared sin orden. A la derecha, la primera solo tiene la pintura sucia y gastada, la segunda tiene óxido en los bajos y chorreones bajo las ventanas, y la tercera, placas grandes de óxido en los bajos, las esquinas de las ventanas y el borde del techo"><figcaption>Izquierda, antes; derecha, ahora: gastada, con óxido localizado y destrozada</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/oxido_v3_cerca_antes_ahora.webp" data-full="capturas/oxido_v3_cerca_antes_ahora.full.webp" width="900" height="565" alt="Detalle de la pared junto a la rueda, antes y ahora, en dos niveles de desgaste. A la derecha, el óxido asoma en el borde inferior, alrededor del paso de rueda, en las esquinas de las ventanas y en los remaches, con chorreones finos que bajan desde ahí"><figcaption>De cerca: bajos, paso de rueda, esquinas de ventana y remaches</figcaption></figure>
+    </div>
+    <p>El óxido de las caravanas era un ruido repartido por toda la chapa: podía salir una mancha en mitad de una pared sin nada que la explicase. En una caravana real empieza donde se queda el agua: los bajos, el paso de rueda, los remaches, las esquinas de las ventanas y la junta del techo. Ahora nace ahí y escurre hacia abajo. También hay tres niveles: pintura gastada, óxido localizado y destrozada. De momento está probado en la caravana clásica; el siguiente paso es llevarlo al resto del parque.</p>
+    <div class="note"><b>Nota técnica</b>El material no puede saber dónde hay una ventana, así que se lo cuenta la geometría. La chapa se divide en cuadros de 7 centímetros y cada punto guarda a cuántos metros está del borde de abajo, del paso de rueda, de la junta del techo, de la claraboya y de la esquina de ventana más cercana. El material suma esas distancias a un ruido y decide dónde salta la pintura y por dónde bajan los chorreones; un solo número por caravana marca lo avanzado que está. La primera versión añadía todo esto al material de pintura que comparte el parque, y resultó demasiado grande para la tarjeta gráfica: el render seguía solo con el procesador y tardaba 51 minutos. Con un material propio para las caravanas, más ligero, la misma vista vuelve a tardar poco más de un minuto.</div>
+    <div class="facts"><span>5 orígenes con distancia en metros, más los remaches</span><span>Cuadros de 7 cm</span><span>3 niveles de desgaste con un solo número</span><span>2 materiales propios</span><span>10 controles nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · Entorno</span><span>23 dic 2026</span></div>
