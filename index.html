@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>1.286</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.296</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -206,6 +206,18 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · Entorno</span><span>24 dic 2026</span></div>
+    <h3>La cubierta de la fortaleza</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/a7_fortaleza_b3_antes_ahora.webp" data-full="capturas/a7_fortaleza_b3_antes_ahora.full.webp" width="900" height="1036" alt="Cuatro vistas de día de la cubierta de la fortaleza 07, antes y ahora. Antes, cajas apiladas con cuadrados amarillos por ventanas, una garita sobre patas de celosía y el ala vacía. Ahora, casetas de hormigón y chapa con puertas, ventanas y persianas, una torre central con pasarelas y antenas, garitas acristaladas sobre pilares de hormigón, depósitos, aires acondicionados y un suelo de losas"><figcaption>Izquierda, antes; derecha, ahora</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/a7_fortaleza_b3_anochecer.webp" data-full="capturas/a7_fortaleza_b3_anochecer.full.webp" width="900" height="506" alt="La cubierta de la fortaleza al anochecer: ventanas cálidas encendidas en unas casetas sí y en otras no, dos puertas iluminadas al pie de los pilares y el 07 alumbrado en la fachada"><figcaption>Al anochecer, unas ventanas encendidas y otras no</figcaption></figure>
+    </div>
+    <p>Quedaba lo de arriba: cajas apiladas con cuadrados amarillos pegados que hacían de ventanas, encendidos hasta de día. Ahora es una base en uso. Las casetas tienen plantas, terrazas con barandilla, puertas y ventanas con su hueco y su persiana. La torre central lleva pasarelas y un mástil con antenas, y las garitas, una cabina acristalada que se abre hacia arriba para ver el pie del muro. Entre medias, lo que mantiene todo en marcha: depósitos, enfriadoras, respiraderos y parabólicas. Con esto se termina la fortaleza.</p>
+    <div class="note"><b>Nota técnica</b>El programa que reparte la cubierta no modela nada: divide el suelo en celdas de seis metros, apunta cuáles están ocupadas y deja un punto por cada caja, con sus medidas guardadas. Otro nodo convierte después cada punto en una caja con los cantos matados o en una pared con su hueco. Separarlo tiene un motivo práctico: con todo junto, el código tardaba minutos en compilarse; así, medio segundo. Las ventanas de noche tienen truco: solo las ven la cámara y los reflejos, y lo que alumbra son luces de verdad. Cuando iluminaban ellas, el ruido del render acababa convertido en manchas de camuflaje por las paredes.</div>
+    <div class="facts"><span>De 186.799 a 310.132 caras</span><span>691 piezas repetidas</span><span>De 15 a 20 luces</span><span>Se recalcula en 0,2–1,4 s</span><span>10 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · Entorno</span><span>24 dic 2026</span></div>
