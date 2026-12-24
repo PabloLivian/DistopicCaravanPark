@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>1.302</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.304</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -206,6 +206,19 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · Fuego</span><span>24 dic 2026</span></div>
+    <h3>La luz del fuego sigue a la llama</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/a4_fuego_b2_plaza_antes_ahora.webp" data-full="capturas/a4_fuego_b2_plaza_antes_ahora.full.webp" width="900" height="252" alt="Un bidón ardiendo delante de un puesto de chapa, de noche, antes y ahora. Antes, la pared y los postes salen lavados en crema. Ahora se ve el relieve de la chapa y el color de la madera"><figcaption>El puesto de la plaza de noche, antes y ahora</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/a4_fuego_b2_este_antes_ahora.webp" data-full="capturas/a4_fuego_b2_este_antes_ahora.full.webp" width="900" height="252" alt="Un bidón ardiendo con la ciudad de noche al fondo, antes y ahora. Ahora la llama destaca más y el suelo de alrededor queda más oscuro"><figcaption>El bidón del este, antes y ahora</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/a4_fuego_b2_atardecer_antes_ahora.webp" data-full="capturas/a4_fuego_b2_atardecer_antes_ahora.full.webp" width="900" height="252" alt="El mismo puesto de la plaza al atardecer, antes y ahora. El cambio es más discreto: la chapa queda algo menos teñida de naranja"><figcaption>La plaza al atardecer, con un cambio más discreto</figcaption></figure>
+    </div>
+    <p>Los bidones ya tenían una llama de verdad, pero la luz que daban era una bombilla escondida: siempre igual y demasiado fuerte. Ahora cada bidón ilumina según lo que brilla su propia llama en cada instante, y el punto de luz sube, baja y se ladea con ella, así que las paredes laten y las sombras se mueven. También ilumina menos, y la chapa del puesto ha recuperado el relieve.</p>
+    <div class="note"><b>Nota técnica</b>El truco habitual para que un fuego parpadee es mover la luz con un ruido aleatorio, pero entonces la llama crece y la pared se apaga, o al revés. Aquí se mide la simulación: para cada fotograma del bucle se calcula cuánto emite lo que asoma del bidón y dónde está su centro, y esa curva mueve la luz. Medir solo lo que asoma importa: la llama entera varía un 9 %, pero la parte que se ve, un 23 %. El nivel no es el físico: con la luz exacta de esa llama, el fuego apenas se notaría junto a la bombilla del puesto.</div>
+    <div class="facts"><span>240 valores por bucle</span><span>De 80 a 20 de noche</span><span>De 25 a 10 al atardecer</span><span>La pared varía un ±16 %</span><span>2 sliders nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · Fuego</span><span>24 dic 2026</span></div>
