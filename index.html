@@ -170,7 +170,7 @@
   <section class="stats" aria-label="Cifras del proyecto">
     <div class="stat"><b>7 de 8</b><span>Mejoras hechas</span></div>
     <div class="stat"><b>8</b><span>Tipos de caravana</span></div>
-    <div class="stat"><b>1.296</b><span>Sliders creados</span></div>
+    <div class="stat"><b>1.302</b><span>Sliders creados</span></div>
     <div class="stat"><b>≈160</b><span>Unidades objetivo</span></div>
   </section>
 
@@ -206,6 +206,18 @@
   </div>
 
   <!-- PLANTILLA: copia un <article class="entry"> completo, la entrada nueva va ARRIBA -->
+
+  <article class="entry">
+    <div class="meta"><span class="phase">Mejoras · Luz y color</span><span>24 dic 2026</span></div>
+    <h3>El sol deja de ser una mancha</h3>
+    <div class="shots">
+      <figure><img loading="lazy" decoding="async" src="capturas/a1_curva_tono_atardecer.webp" data-full="capturas/a1_curva_tono_atardecer.full.webp" width="900" height="252" alt="El parque al atardecer desde el aire, antes y ahora. Antes, el sol es una mancha amarilla plana sobre las montañas. Ahora tiene un centro claro que se funde poco a poco con el cielo anaranjado"><figcaption>El mismo render sin curva de tono y con ella</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="capturas/a1_curva_tono_vista_general.webp" data-full="capturas/a1_curva_tono_vista_general.full.webp" width="900" height="1273" alt="Los cinco ambientes del parque desde el aire, antes y ahora: día, atardecer, transición, anochecer y noche cerrada. Ahora las caravanas blancas y las nubes conservan detalle de día, y la franja amarilla del horizonte al anochecer pasa a ser un degradado naranja"><figcaption>Los cinco ambientes: izquierda, antes; derecha, ahora</figcaption></figure>
+    </div>
+    <p>Un render guarda mucha más luz de la que cabe en una pantalla. Hasta ahora, lo que se pasaba del máximo se cortaba sin más: el sol quedaba como una mancha amarilla plana y las caravanas blancas perdían el detalle a mediodía. Ahora una curva de tono comprime esas luces como hace la película de cine, y cada momento del día lleva su propia exposición. No se ha movido ni una luz ni un material: es la misma escena, mejor revelada.</p>
+    <div class="note"><b>Nota técnica</b>La curva es ACES 2.0, elegida frente a ACES 1.0, que devolvía el cielo al amarillo, y a AgX, que lavaba el atardecer. Tiene un precio: hunde las sombras, y este parque es casi todo sombra. Al atardecer dejaba casi en negro el 38 % de la calle. Lo resuelve una luz de fondo mínima, sumada justo antes de la curva, que lo baja al 9 %. El otro detalle está en el orden: al guardar un PNG, el motor ya ha convertido la imagen para pantalla antes de pasar el filtro, así que lo primero que hace el filtro es deshacer esa conversión. Los archivos para etalonaje salen sin curva, para que no se aplique dos veces.</div>
+    <div class="facts"><span>5 ambientes, 4 exposiciones</span><span>De +1,0 a +1,2 pasos de luz</span><span>3 curvas comparadas</span><span>Se apaga con un interruptor</span><span>6 mandos nuevos</span></div>
+  </article>
 
   <article class="entry">
     <div class="meta"><span class="phase">Mejoras · Entorno</span><span>24 dic 2026</span></div>
